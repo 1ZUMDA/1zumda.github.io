@@ -319,7 +319,6 @@ body{padding-bottom:84px}
 <div><span data-i18n="lbl_self">O‘zim uchun</span><b id="r-self"></b></div>
 <div><span data-i18n="lbl_safe">Seyf (qolgani)</span><b id="r-safe"></b></div>
 <div><span data-i18n="comm_lbl">Komissiya</span><b id="r-comm">0 RUB</b></div>
-<div><span data-i18n="margin_lbl">Kurs marjasi (1%)</span><b id="r-margin"></b></div>
 </div>
 <p class="note" data-i18n="try_note">Demo hisob-kitob: haqiqiy pul o‘tkazilmaydi.</p>
 </div>
@@ -343,19 +342,18 @@ body{padding-bottom:84px}
 <div class="wrap">
 <p class="eyebrow rv" data-i18n="nav_price">Narx</p>
 <h2 class="rv" data-i18n="price_title">Komissiya 0%. Narx ochiq.</h2>
-<p class="sub rv" data-i18n="price_p">Biz kurs marjasidan daromad qilamiz va uni har o‘tkazma oldida ko‘rsatamiz. Yashirin to‘lov yo‘q.</p>
+<p class="sub rv" data-i18n="price_p">Demo versiyada o‘tkazma bozor kursi bo‘yicha hisoblanadi: hech qanday komissiya yo‘q.</p>
 <div class="try">
 <div class="panel rv">
 <h3 data-i18n="rate_title">Oluvchiga qancha yetadi?</h3>
 <div class="field"><label for="usd"><span data-i18n="send_lbl">Yuborasiz</span><b id="v-usd">300 $</b></label><input id="usd" type="range" min="50" max="2000" step="10" value="300"></div>
 <p class="big" id="recv"></p>
-<p class="note" data-i18n="rate_note">Demo kurs: 1 $ = 12 000 so‘m, marja 1%. Taqqoslash: 2,24% o‘rtacha umumiy xarajat (Jahon banki, Rossiya–O‘zbekiston, 2021: eski ma’lumot).</p>
+<p class="note" data-i18n="rate_note">Demo kurs: 1 $ = 12 000 so‘m. Taqqoslash: 2,24% o‘rtacha umumiy xarajat (Jahon banki, Rossiya–O‘zbekiston, 2021: eski ma’lumot).</p>
 </div>
 <div class="panel rv">
 <h3 data-i18n="cmp_title">Hisob</h3>
 <div class="res" aria-live="polite">
 <div><span data-i18n="comm_lbl">Komissiya</span><b id="c-comm">0 $</b></div>
-<div><span data-i18n="our_margin">Bizning kurs marjasi (1%)</span><b id="c-margin"></b></div>
 <div><span data-i18n="avg_lbl">O‘rtacha 2,24% bo‘lsa oluvchi oladi</span><b id="c-avg"></b></div>
 <div><span data-i18n="diff_lbl">Farq</span><b id="c-diff" style="color:var(--lime)"></b></div>
 </div>
@@ -379,10 +377,10 @@ body{padding-bottom:84px}
 <div class="wrap">
 <p class="eyebrow rv" data-i18n="dl_eyebrow">Yuklab olish</p>
 <h2 class="rv" data-i18n="dl_title">1ZUMDA ni sinab ko‘ring</h2>
-<p class="rv"><span data-i18n="dl_android">Android 64-bit</span> · v1.0.0 · 30,1 MB</p>
+<p class="rv"><span data-i18n="dl_android">Android 64-bit</span> · v1.0.1 · 30,1 MB</p>
 <p class="rv" data-i18n="dl_steps">Yuklab oling, “noma’lum manbalardan o‘rnatish”ga ruxsat bering va faylni oching.</p>
 <a class="btn rv" href="https://github.com/1ZUMDA/1zumda.github.io/releases/latest/download/1ZUMDA.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-i18n="cta_download">APK yuklab olish</span></a>
-<code>SHA-256: 47cc0c186298861155ce6889531dccc316ca1e8d76ebf7dcd07db4e50fae7d29</code>
+<code>SHA-256: d8781386532e03c021cd481dc7b5e5c5f3809e8d66aaeb6dd027695ffd0afd4e</code>
 </div>
 </section>
 </main>
@@ -423,13 +421,13 @@ body{padding-bottom:84px}
     b4_t: 'Накопления на цель', b4_p: '5 000 $ на машину', b5_t: '3 языка', b5_p: 'Понятно всей семье.', b6_t: 'Безопасно', b6_p: 'Полный номер карты не сохраняется.',
     try_title: 'Попробуйте распределение сами', try_p: 'Введите зарплату и двигайте доли. Расчёт по демо-курсу: 1 RUB = 150 сум.',
     sp_title: 'Распределение зарплаты', salary_lbl: 'Зарплата (RUB)', lbl_parents: 'Родители', lbl_self: 'Для себя', lbl_safe: 'Сейф (остаток)',
-    res_title: 'Результат', comm_lbl: 'Комиссия', margin_lbl: 'Маржа по курсу (1%)', try_note: 'Демо-расчёт: реальные деньги не переводятся.',
+    res_title: 'Результат', comm_lbl: 'Комиссия', try_note: 'Демо-расчёт: реальные деньги не переводятся.',
     how_title: 'Три шага', how_h: 'Простой порядок', s1_t: 'Укажите зарплату', s1_p: 'Один раз создаёте шаблон.',
     s2_t: 'Распределите', s2_p: 'Одним подтверждением на все карты.', s3_t: 'Контролируйте', s3_p: 'Лимиты, дом, налоги и накопления в одном месте.',
-    price_title: 'Комиссия 0%. Цена открыта.', price_p: 'Мы зарабатываем на марже по курсу и показываем её перед каждым переводом. Скрытых платежей нет.',
-    rate_title: 'Сколько дойдёт получателю?', send_lbl: 'Отправляете', cmp_title: 'Расчёт', our_margin: 'Наша маржа по курсу (1%)',
+    price_title: 'Комиссия 0%. Цена открыта.', price_p: 'В демо-версии перевод считается по рыночному курсу: никакой комиссии нет.',
+    rate_title: 'Сколько дойдёт получателю?', send_lbl: 'Отправляете', cmp_title: 'Расчёт',
     avg_lbl: 'Получатель получил бы при средних 2,24%', diff_lbl: 'Разница',
-    rate_note: 'Демо-курс: 1 $ = 12 000 сум, маржа 1%. Сравнение: средние 2,24% суммарных расходов (Всемирный банк, Россия–Узбекистан, 2021, устаревшие данные).',
+    rate_note: 'Демо-курс: 1 $ = 12 000 сум. Сравнение: средние 2,24% суммарных расходов (Всемирный банк, Россия–Узбекистан, 2021, устаревшие данные).',
     faq_title: 'Частые вопросы',
     q1: 'Это переводит реальные деньги?', a1: 'Пока нет. Это демо: банк, курсы и счета условные. Интеграция с банком — на следующем этапе.',
     q2: 'На каких телефонах работает?', a2: 'Android (64-бит). Версия для iOS — позже.',
@@ -456,13 +454,13 @@ body{padding-bottom:84px}
     b4_t: 'Savings goals', b4_p: '$5,000 for a car', b5_t: '3 languages', b5_p: 'The whole family can use it.', b6_t: 'Secure', b6_p: 'Full card numbers are not stored.',
     try_title: 'Try the split yourself', try_p: 'Enter a salary and move the shares. Calculated at the demo rate: 1 RUB = 150 UZS.',
     sp_title: 'Salary split', salary_lbl: 'Salary (RUB)', lbl_parents: 'Parents', lbl_self: 'Myself', lbl_safe: 'Savings (the rest)',
-    res_title: 'Result', comm_lbl: 'Commission', margin_lbl: 'Rate margin (1%)', try_note: 'Demo calculation: no real money is moved.',
+    res_title: 'Result', comm_lbl: 'Commission', try_note: 'Demo calculation: no real money is moved.',
     how_title: 'Three steps', how_h: 'Simple flow', s1_t: 'Enter your salary', s1_p: 'You build the template once.',
     s2_t: 'Allocate', s2_p: 'One confirmation reaches every card.', s3_t: 'Stay in control', s3_p: 'Limits, home, taxes and savings in one place.',
-    price_title: '0% commission. Open pricing.', price_p: 'We earn from a rate margin and show it before every transfer. No hidden fees.',
-    rate_title: 'How much does the recipient get?', send_lbl: 'You send', cmp_title: 'Breakdown', our_margin: 'Our rate margin (1%)',
+    price_title: '0% commission. Open pricing.', price_p: 'In the demo, transfers are calculated at the market rate: there is no commission at all.',
+    rate_title: 'How much does the recipient get?', send_lbl: 'You send', cmp_title: 'Breakdown',
     avg_lbl: 'Recipient would get at the 2.24% average', diff_lbl: 'Difference',
-    rate_note: 'Demo rate: $1 = 12,000 UZS, margin 1%. Comparison: 2.24% average total cost (World Bank, Russia–Uzbekistan, 2021, outdated data).',
+    rate_note: 'Demo rate: $1 = 12,000 UZS. Comparison: 2.24% average total cost (World Bank, Russia–Uzbekistan, 2021, outdated data).',
     faq_title: 'Frequently asked questions',
     q1: 'Does it move real money?', a1: 'Not yet. This is a demo: the bank, rates and accounts are simulated. Bank integration comes next.',
     q2: 'Which phones does it support?', a2: 'Android (64-bit). iOS comes later.',
@@ -494,27 +492,25 @@ body{padding-bottom:84px}
     }
     var safe = 100 - v.family - v.parents - v.self;
     var salary = Math.max(0, +$('salary').value || 0);
-    var RATE = 150, M = 0.01;
+    var RATE = 150;
     order.forEach(function (k) { $('v-' + k).textContent = v[k] + '%'; $('b-' + k).style.flexGrow = v[k]; });
     $('b-safe').style.flexGrow = safe;
     var w = W[lang];
-    function line(pct, stays) { var a = salary * pct / 100; return stays ? fmt(a) + ' RUB · ' + w.stays : fmt(a) + ' RUB → ' + fmt(a * RATE * (1 - M)) + ' ' + w.som; }
+    function line(pct, stays) { var a = salary * pct / 100; return stays ? fmt(a) + ' RUB · ' + w.stays : fmt(a) + ' RUB → ' + fmt(a * RATE) + ' ' + w.som; }
     $('r-family').textContent = line(v.family);
     $('r-parents').textContent = line(v.parents);
     $('r-self').textContent = line(v.self, true);
     $('r-safe').textContent = line(safe) + ' (' + safe + '%)';
-    $('r-margin').textContent = fmt(salary * (v.family + v.parents + safe) / 100 * M) + ' RUB';
   }
   order.forEach(function (k) { sliders[k].addEventListener('input', function () { split(k); }); });
   $('salary').addEventListener('input', function () { split(); });
 
   // Kurs hisoblagichi
   function rate() {
-    var usd = +$('usd').value, R = 12000, M = 0.01, AVG = 0.0224, w = W[lang];
-    var ours = usd * R * (1 - M), avg = usd * R * (1 - AVG);
+    var usd = +$('usd').value, R = 12000, AVG = 0.0224, w = W[lang];
+    var ours = usd * R, avg = usd * R * (1 - AVG);
     $('v-usd').textContent = fmt(usd) + ' $';
     $('recv').textContent = fmt(ours) + ' ' + w.som;
-    $('c-margin').textContent = (usd * M).toFixed(2) + ' $';
     $('c-avg').textContent = fmt(avg) + ' ' + w.som;
     $('c-diff').textContent = '+' + fmt(ours - avg) + ' ' + w.som;
   }
