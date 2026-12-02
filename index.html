@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1ZUMDA — xorijda ishlayotganlar uchun moliyaviy ilova</title>
+<meta name="description" content="Oylikni oila, ota-ona, o‘zingiz va omonatga bir tasdiqda taqsimlang. Uy va soliq qarzi nazoratda. Komissiya 0%, narx ochiq. Demo versiya.">
+<meta name="theme-color" content="#07140c">
+<link rel="canonical" href="https://1zumda.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1ZUMDA — bir yuborish, hammasi taqsimlandi">
+<meta property="og:description" content="Xorijda ishlayotganlar uchun: taqsimlash, nazorat, Uyim (kommunal va soliq) va omonat. Komissiya 0%.">
+<meta property="og:url" content="https://1zumda.github.io/">
+<meta property="og:image" content="https://1zumda.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{--ink:#07140c;--ink2:#0e2a18;--paper:#f0f4ec;--card:#fff;--lime:#c4f561;--green:#1f7a3d;--text:#0a140e;--soft:#46564b;--softdark:#a9c7b3;--line:#dce5d6;--red:#c8372d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,Arial,sans-serif;color:var(--text);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:var(--ink);padding:10px 14px;border-radius:10px;z-index:10}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:rgba(7,20,12,.92);backdrop-filter:blur(10px);color:#f0f4ec}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;text-decoration:none;letter-spacing:-.3px}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--softdark)}
+nav a:hover{color:#fff}
+.lang{display:flex;gap:4px}
+.lang button{font:600 13px Inter,sans-serif;color:var(--softdark);background:transparent;border:1px solid #ffffff2a;border-radius:999px;padding:6px 11px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 16px Inter,sans-serif;text-decoration:none;color:var(--ink);background:linear-gradient(90deg,#d3f87f,#86e06c);padding:15px 26px;border-radius:999px;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:#f0f4ec;border:1px solid #ffffff40}
+.btn.small{padding:10px 18px;font-size:14px}
+.hero{background:radial-gradient(900px 500px at 85% 20%,#1b5430 0,transparent 60%),linear-gradient(160deg,#04100a,#0a2415 70%);color:#f0f4ec;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:72px 88px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.hero .eyebrow,.dark .eyebrow{color:var(--lime)}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 20px}
+.hero p.lead{font-size:20px;color:var(--softdark);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 18px}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--lime);background:#ffffff14;border:1px solid #ffffff24;border-radius:999px;padding:8px 14px}
+.phones{position:relative;height:560px}
+.phone{position:absolute;width:256px;aspect-ratio:1080/2412;border-radius:42px;background:#0b1510;padding:9px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.phone img{width:100%;height:100%;border-radius:34px;object-fit:cover}
+.hero .p1{right:150px;top:30px;transform:rotate(-4deg)}
+.hero .p2{right:-10px;top:90px;transform:rotate(4deg)}
+.facts{background:var(--ink2);color:#f0f4ec}
+.facts .wrap{display:flex;flex-wrap:wrap;gap:20px 56px;justify-content:center;padding-block:28px;align-items:center}
+.facts b{font:700 34px 'Space Grotesk',sans-serif;color:var(--lime);margin-right:10px}
+.facts small{display:block;width:100%;text-align:center;color:var(--softdark);font-size:13px}
+.facts small a{color:var(--softdark)}
+section{padding-block:88px}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 0}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:72px}
+.feature.rev .shots{order:-1}
+.feature h3{font-size:30px;line-height:1.15;margin-bottom:12px}
+.feature p{font-size:18px;color:var(--soft);max-width:30em}
+.shots{display:flex;gap:18px;justify-content:center;min-width:0}
+.shots .phone{position:static;width:min(230px,calc(50% - 9px));transform:none}
+.shots .phone:nth-child(2){margin-top:44px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;counter-reset:s}
+.step{background:var(--card);border-radius:24px;padding:30px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--lime);font:700 20px 'Space Grotesk',sans-serif;margin-bottom:16px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{color:var(--soft)}
+.dark{background:var(--ink);color:#f0f4ec}
+.dark p{color:var(--softdark)}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.pricecard{background:var(--ink2);border-radius:28px;padding:36px}
+.pricecard b{display:block;font:700 96px/1 'Space Grotesk',sans-serif;color:var(--lime)}
+.pricecard span{font-size:18px;color:var(--softdark)}
+.dark .price p{font-size:18px;margin-top:16px}
+details{background:var(--card);border-radius:18px;padding:20px 24px;margin-top:14px}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:10px;color:var(--soft)}
+.download{text-align:center;background:linear-gradient(160deg,#04100a,#0a2415);color:#f0f4ec}
+.download h2{margin-bottom:14px}
+.download p{color:var(--softdark);max-width:36em;margin:12px auto}
+.download .btn{margin-top:18px}
+code{display:block;word-break:break-all;font:13px ui-monospace,Menlo,monospace;color:var(--softdark);background:#ffffff10;border-radius:12px;padding:12px 14px;margin:14px auto 0;max-width:640px}
+footer{background:var(--ink);color:var(--softdark);padding-block:34px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:var(--softdark)}
+@media (max-width:900px){
+.hero .wrap,.feature,.price{grid-template-columns:1fr}
+.hero .wrap{padding-block:48px 56px}
+.phones{height:470px}
+.hero .p1{left:8%;right:auto;width:210px}
+.hero .p2{right:6%;width:210px}
+.feature{gap:30px;margin-top:56px}
+.feature.rev .shots{order:0}
+.steps{grid-template-columns:1fr}
+nav{display:none}
+.bar .btn{display:none}
+.lang{margin-left:auto}
+section{padding-block:60px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Asosiy qismga o‘tish</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="36" height="36">1ZUMDA</a>
+<nav aria-label="Sahifa bo‘limlari">
+<a href="#features" data-i18n="nav_features">Imkoniyatlar</a>
+<a href="#price" data-i18n="nav_price">Narx</a>
+<a href="#faq" data-i18n="nav_faq">Savol-javob</a>
+</nav>
+<div class="lang" role="group" aria-label="Til / Language">
+<button type="button" data-lang="uz" aria-pressed="true">UZ</button>
+<button type="button" data-lang="ru" aria-pressed="false">RU</button>
+<button type="button" data-lang="en" aria-pressed="false">EN</button>
+</div>
+<a class="btn small" href="https://github.com/1ZUMDA/1zumda.github.io/releases/latest/download/1ZUMDA.apk" data-i18n="cta_download">APK yuklab olish</a>
+</div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+<div class="wrap">
+<div>
+<p class="eyebrow" data-i18n="hero_eyebrow">Xorijda ishlayotganlar uchun</p>
+<h1 data-i18n="hero_title">Bir yuborish, hammasi taqsimlandi.</h1>
+<p class="lead" data-i18n="hero_text">1ZUMDA oyligingizni oila, ota-ona, o‘zingiz va omonatingizga bir tasdiqda taqsimlaydi. Uyingiz va soliqlaringiz ham nazoratda.</p>
+<div class="cta">
+<a class="btn" href="https://github.com/1ZUMDA/1zumda.github.io/releases/latest/download/1ZUMDA.apk" data-i18n="cta_download">APK yuklab olish</a>
+<a class="btn ghost" href="#how" data-i18n="hero_more">Qanday ishlaydi</a>
+</div>
+<p class="badge" data-i18n="hero_badge">Demo versiya: haqiqiy pul o‘tkazilmaydi</p>
+</div>
+<div class="phones" aria-hidden="false">
+<div class="phone p1"><img src="assets/home1.webp" alt="1ZUMDA bosh sahifasi: balans, tezkor tugmalar va soliq qarzi haqida ogohlantirish" width="540" height="1206"></div>
+<div class="phone p2"><img src="assets/uyim.webp" alt="Uyim bo‘limi: kommunal to‘lovlar, muddati o‘tgani qizil" width="540" height="1206" loading="lazy"></div>
+</div>
+</div>
+</div>
+
+<div class="facts">
+<div class="wrap">
+<div><b data-i18n="facts_1n">18,9 mlrd $</b><span data-i18n="facts_1">O‘zbekistonga 2025-yilda kelgan pul o‘tkazmalari</span></div>
+<div><b>78%</b><span data-i18n="facts_2">shundan Rossiyadan (2025-yil yanvar–oktyabr)</span></div>
+<small><span data-i18n="facts_src">Manba: Markaziy bank,</span> <a href="https://kun.uz/en/news/2026/03/17/remittances-to-uzbekistan-exceed-189-billion-tripling-in-five-years" rel="noopener">kun.uz</a></small>
+</div>
+</div>
+
+<section id="features">
+<div class="wrap">
+<p class="eyebrow" data-i18n="nav_features">Imkoniyatlar</p>
+<h2 data-i18n="features_title">Hamma narsa bitta ilovada</h2>
+
+<div class="feature">
+<div>
+<h3 data-i18n="f1_t">Bir tugma, hamma karta</h3>
+<p data-i18n="f1_p">Shablonda har bir odamga ulush belgilang: foiz yoki aniq summa. Qolgani seyfga ketadi.</p>
+</div>
+<div class="shots">
+<div class="phone"><img src="assets/template.webp" alt="Taqsimot shabloni: halqa diagramma va har bir ulush uchun foiz" width="540" height="1206" loading="lazy"></div>
+<div class="phone"><img src="assets/send.webp" alt="Yuborish ekrani: karta raqami, kimga va oylik limit" width="540" height="1206" loading="lazy"></div>
+</div>
+</div>
+
+<div class="feature rev">
+<div>
+<h3 data-i18n="f2_t">Nazorat va limit</h3>
+<p data-i18n="f2_p">Kunlik limit, tahlil va har bir odam uchun oylik limit. Oshib ketsa ogohlantiradi, tanlov o‘zingizda.</p>
+</div>
+<div class="shots">
+<div class="phone"><img src="assets/analytics.webp" alt="Tahlil: oylik daromad qayerga ketgani halqa diagrammada" width="540" height="1206" loading="lazy"></div>
+<div class="phone"><img src="assets/home1.webp" alt="Bosh sahifa: kunlik limit va balans" width="540" height="1206" loading="lazy"></div>
+</div>
+</div>
+
+<div class="feature">
+<div>
+<h3 data-i18n="f3_t">Uyim: kommunal va soliq</h3>
+<p data-i18n="f3_p">Elektr, gaz, suv va soliq qarzi bir joyda. Muddati o‘tgani qizil bilan ajratiladi.</p>
+</div>
+<div class="shots">
+<div class="phone"><img src="assets/uyim-tax.webp" alt="Soliqlar: yer solig‘i muddati o‘tgan, qizil belgi" width="540" height="1206" loading="lazy"></div>
+<div class="phone"><img src="assets/pay-tax.webp" alt="Soliq to‘lovi: summa, karta va kurs marjasi" width="540" height="1206" loading="lazy"></div>
+</div>
+</div>
+
+<div class="feature rev">
+<div>
+<h3 data-i18n="f4_t">Maqsadli omonat</h3>
+<p data-i18n="f4_p">Mashina, safar, to‘y: maqsad qo‘ying va oyiga qancha yig‘ish kerakligini ko‘ring.</p>
+</div>
+<div class="shots">
+<div class="phone"><img src="assets/goals.webp" alt="Omonatlarim: Mashina va Safar maqsadlari" width="540" height="1206" loading="lazy"></div>
+<div class="phone"><img src="assets/goal.webp" alt="Mashina omonati: 23% yig‘ilgan, oyiga 275 dollar" width="540" height="1206" loading="lazy"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="background:#e6ede0">
+<div class="wrap">
+<p class="eyebrow" data-i18n="how_title">Uch qadam</p>
+<h2 data-i18n="how_h">Oddiy ish tartibi</h2>
+<div class="steps">
+<div class="step"><h3 data-i18n="s1_t">Oylikni kiriting</h3><p data-i18n="s1_p">Bir marta shablon tuzasiz.</p></div>
+<div class="step"><h3 data-i18n="s2_t">Taqsimlang</h3><p data-i18n="s2_p">Bir tasdiqda hamma kartaga.</p></div>
+<div class="step"><h3 data-i18n="s3_t">Nazorat qiling</h3><p data-i18n="s3_p">Limit, uy, soliq va omonat bir joyda.</p></div>
+</div>
+</div>
+</section>
+
+<section id="price" class="dark">
+<div class="wrap price">
+<div>
+<p class="eyebrow" data-i18n="nav_price">Narx</p>
+<h2 data-i18n="price_title">Komissiya 0%. Narx ochiq.</h2>
+<p data-i18n="price_p">Biz kurs marjasidan daromad qilamiz va uni har o‘tkazma oldida ko‘rsatamiz. Yashirin to‘lov yo‘q.</p>
+<p data-i18n="price_ex">Misol (demo kurs): 300 $ yuborasiz, bozor kursi 12 000 so‘m, marja 1%. Oluvchiga 3 564 000 so‘m yetadi.</p>
+</div>
+<div class="pricecard"><b>0%</b><span data-i18n="price_card">komissiya</span></div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap" style="max-width:820px">
+<p class="eyebrow" data-i18n="nav_faq">Savol-javob</p>
+<h2 data-i18n="faq_title">Savol-javob</h2>
+<details><summary data-i18n="q1">Bu haqiqiy pul o‘tkazadimi?</summary><p data-i18n="a1">Hozircha yo‘q. Bu demo versiya: bank, kurs va hisoblar soxta. Bank bilan integratsiya keyingi bosqichda.</p></details>
+<details><summary data-i18n="q2">Qaysi telefonlarda ishlaydi?</summary><p data-i18n="a2">Android (64-bit). iOS versiyasi keyin.</p></details>
+<details><summary data-i18n="q3">Ma’lumotlarim qayerda saqlanadi?</summary><p data-i18n="a3">Demo versiyada faqat telefoningizda. To‘liq karta raqami saqlanmaydi, faqat oxirgi 4 raqam.</p></details>
+<details><summary data-i18n="q4">APK xavfsizmi?</summary><p data-i18n="a4">Faylni faqat shu sahifadan yuklang va SHA-256 kontrol summasini solishtiring. O‘rnatish uchun “noma’lum manbalar”ga ruxsat kerak bo‘ladi.</p></details>
+</div>
+</section>
+
+<section id="download" class="download">
+<div class="wrap">
+<p class="eyebrow" style="color:var(--lime)" data-i18n="dl_eyebrow">Yuklab olish</p>
+<h2 data-i18n="dl_title">APK yuklab oling</h2>
+<p><span data-i18n="dl_android">Android 64-bit</span> · v1.0.0 · 30,1 MB</p>
+<p data-i18n="dl_steps">Yuklab oling, “noma’lum manbalardan o‘rnatish”ga ruxsat bering va faylni oching.</p>
+<a class="btn" href="https://github.com/1ZUMDA/1zumda.github.io/releases/latest/download/1ZUMDA.apk" data-i18n="cta_download">APK yuklab olish</a>
+<code>SHA-256: 47cc0c186298861155ce6889531dccc316ca1e8d76ebf7dcd07db4e50fae7d29</code>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>© 2026 1ZUMDA</span>
+<span data-i18n="footer_note">Demo versiya. Bu moliyaviy maslahat emas.</span>
+<a href="https://github.com/1ZUMDA" rel="noopener">GitHub</a>
+</div>
+</footer>
+
+<script>
+(function () {
+  var D = {
+    uz: {},
+    ru: {
+      skip: 'Перейти к содержимому', nav_features: 'Возможности', nav_price: 'Цена', nav_faq: 'Вопросы',
+      cta_download: 'Скачать APK', hero_eyebrow: 'Для тех, кто работает за границей',
+      hero_title: 'Один перевод — и всё распределено.',
+      hero_text: '1ZUMDA делит зарплату между семьёй, родителями, вами и накоплениями за одно подтверждение. Дом и налоги тоже под контролем.',
+      hero_badge: 'Демо-версия: реальные деньги не переводятся', hero_more: 'Как это работает',
+      facts_1n: '18,9 млрд $', facts_1: 'Денежные переводы в Узбекистан в 2025 году', facts_2: 'из них из России (январь–октябрь 2025)',
+      facts_src: 'Источник: Центральный банк,', features_title: 'Всё в одном приложении',
+      f1_t: 'Одна кнопка — все карты', f1_p: 'В шаблоне задайте долю каждому: процент или сумму. Остаток уходит в сейф.',
+      f2_t: 'Контроль и лимиты', f2_p: 'Дневной лимит, аналитика и месячный лимит на каждого человека. При превышении предупредит, выбор за вами.',
+      f3_t: 'Мой дом: коммунальные и налоги', f3_p: 'Электричество, газ, вода и налоговый долг в одном месте. Просроченное выделяется красным.',
+      f4_t: 'Накопления на цель', f4_p: 'Машина, поездка, свадьба: поставьте цель и узнайте, сколько откладывать в месяц.',
+      how_title: 'Три шага', how_h: 'Простой порядок', s1_t: 'Укажите зарплату', s1_p: 'Один раз создаёте шаблон.',
+      s2_t: 'Распределите', s2_p: 'Одним подтверждением на все карты.', s3_t: 'Контролируйте', s3_p: 'Лимиты, дом, налоги и накопления в одном месте.',
+      price_title: 'Комиссия 0%. Цена открыта.', price_p: 'Мы зарабатываем на марже по курсу и показываем её перед каждым переводом. Скрытых платежей нет.',
+      price_ex: 'Пример (демо-курс): вы отправляете 300 $, рыночный курс 12 000 сум, маржа 1%. Получатель получит 3 564 000 сум.',
+      price_card: 'комиссия', faq_title: 'Вопросы и ответы',
+      q1: 'Это переводит реальные деньги?', a1: 'Пока нет. Это демо: банк, курсы и счета условные. Интеграция с банком — на следующем этапе.',
+      q2: 'На каких телефонах работает?', a2: 'Android (64-бит). Версия для iOS — позже.',
+      q3: 'Где хранятся мои данные?', a3: 'В демо — только на вашем телефоне. Полный номер карты не сохраняется, только последние 4 цифры.',
+      q4: 'Безопасен ли APK?', a4: 'Скачивайте файл только с этой страницы и сверьте контрольную сумму SHA-256. Для установки нужно разрешить «неизвестные источники».',
+      dl_eyebrow: 'Скачать', dl_title: 'Скачайте APK', dl_android: 'Android 64-бит',
+      dl_steps: 'Скачайте, разрешите «установку из неизвестных источников» и откройте файл.',
+      footer_note: 'Демо-версия. Это не финансовая рекомендация.'
+    },
+    en: {
+      skip: 'Skip to content', nav_features: 'Features', nav_price: 'Pricing', nav_faq: 'FAQ',
+      cta_download: 'Download APK', hero_eyebrow: 'For people working abroad',
+      hero_title: 'One transfer, everything allocated.',
+      hero_text: '1ZUMDA splits your salary between family, parents, yourself and savings in one confirmation. Your home bills and taxes stay under control too.',
+      hero_badge: 'Demo version: no real money is moved', hero_more: 'How it works',
+      facts_1n: '$18.9 bn', facts_1: 'Remittances to Uzbekistan in 2025', facts_2: 'of which from Russia (Jan–Oct 2025)',
+      facts_src: 'Source: Central Bank,', features_title: 'Everything in one app',
+      f1_t: 'One tap, every card', f1_p: 'Set each person’s share in a template: a percentage or a fixed amount. The rest goes to savings.',
+      f2_t: 'Control and limits', f2_p: 'A daily limit, analytics and a monthly limit per person. It warns you when you go over, the choice stays yours.',
+      f3_t: 'My home: utilities and taxes', f3_p: 'Electricity, gas, water and tax debt in one place. Overdue items turn red.',
+      f4_t: 'Savings goals', f4_p: 'A car, a trip, a wedding: set a goal and see how much to save each month.',
+      how_title: 'Three steps', how_h: 'Simple flow', s1_t: 'Enter your salary', s1_p: 'You build the template once.',
+      s2_t: 'Allocate', s2_p: 'One confirmation reaches every card.', s3_t: 'Stay in control', s3_p: 'Limits, home, taxes and savings in one place.',
+      price_title: '0% commission. Open pricing.', price_p: 'We earn from a rate margin and show it before every transfer. No hidden fees.',
+      price_ex: 'Example (demo rate): you send $300, market rate 12,000 UZS, margin 1%. The recipient gets 3,564,000 UZS.',
+      price_card: 'commission', faq_title: 'FAQ',
+      q1: 'Does it move real money?', a1: 'Not yet. This is a demo: the bank, rates and accounts are simulated. Bank integration comes next.',
+      q2: 'Which phones does it support?', a2: 'Android (64-bit). iOS comes later.',
+      q3: 'Where is my data stored?', a3: 'In the demo, only on your phone. Full card numbers are never stored, only the last 4 digits.',
+      q4: 'Is the APK safe?', a4: 'Download the file only from this page and compare the SHA-256 checksum. Installing requires allowing “unknown sources”.',
+      dl_eyebrow: 'Download', dl_title: 'Download the APK', dl_android: 'Android 64-bit',
+      dl_steps: 'Download it, allow “install from unknown sources” and open the file.',
+      footer_note: 'Demo version. This is not financial advice.'
+    }
+  };
+  var TITLES = {
+    uz: '1ZUMDA — xorijda ishlayotganlar uchun moliyaviy ilova',
+    ru: '1ZUMDA — финансовое приложение для работающих за границей',
+    en: '1ZUMDA — a finance app for people working abroad'
+  };
+  var nodes = document.querySelectorAll('[data-i18n]');
+  nodes.forEach(function (n) { D.uz[n.getAttribute('data-i18n')] = n.textContent; });
+  var buttons = document.querySelectorAll('[data-lang]');
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.title = TITLES[lang];
+    nodes.forEach(function (n) {
+      var v = D[lang][n.getAttribute('data-i18n')];
+      n.textContent = v !== undefined ? v : D.uz[n.getAttribute('data-i18n')];
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); }); });
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'uz').slice(0, 2);
+  var start = saved && D[saved] ? saved : (nav === 'ru' || nav === 'en' ? nav : 'uz');
+  if (start !== 'uz') setLang(start);
+})();
+</script>
+</body>
+</html>
